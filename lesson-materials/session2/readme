@@ -1,0 +1,9 @@
+
+### 1. uv insall airclow
+~~~
+uv vuen --python 3.11
+uv pip install apache-airflow==3.0
+~~~
+
+### 2. docker compose
+
